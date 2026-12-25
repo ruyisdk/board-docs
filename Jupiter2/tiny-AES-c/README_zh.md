@@ -15,15 +15,15 @@ profile: tiny-AES-c
 安装依赖包
 
 ```
-sudo apt update; sudo apt install -y git make build-essential
+sudo apt update && sudo apt install -y wget tar git file build-essential
 ```
 
 安装 ruyi 包管理器
 
 ```
-wget https://mirror.iscas.ac.cn/ruyisdk/ruyi/tags/0.51.0/ruyi-0.51.0.riscv64
-chmod +x ruyi-0.51.0.riscv64
-sudo cp -v ruyi-0.51.0.riscv64 /usr/local/bin/ruyi
+wget https://mirror.iscas.ac.cn/ruyisdk/ruyi/stable/latest/ruyi.riscv64
+chmod +x ./ruyi.riscv64
+sudo cp -v ./ruyi.riscv64 /usr/local/bin/ruyi
 ```
 
 安装工具链
