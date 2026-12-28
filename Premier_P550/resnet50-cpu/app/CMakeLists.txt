@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.14)
+project(p550_resnet50_cpu LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 11)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+find_package(ncnn CONFIG REQUIRED)
+add_executable(resnet50_cpu resnet50_cpu.cpp)
+target_link_libraries(resnet50_cpu PRIVATE ncnn)
